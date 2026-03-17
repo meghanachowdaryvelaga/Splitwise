@@ -31,5 +31,6 @@ addGroup(){
   };
   this.groupAdded.emit(group);
   this.value = '';
+  
 }
 }
